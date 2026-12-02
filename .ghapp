@@ -1,9 +1,10 @@
 {
   "id": 187794804,
   "created_at": "2026-12-01T09:10:25.000Z",
-  "repository_selection": "all",
+  "repository_selection": "selected",
   "permissions": {
     "metadata": "read",
     "statuses": "write"
-  }
+  },
+  "repositories": ["community-hierarchy"]
 }
